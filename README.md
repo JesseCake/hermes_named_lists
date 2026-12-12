@@ -131,3 +131,7 @@ Needs Linux or macOS (the file lock uses `fcntl`), and nothing beyond Python's s
 | `__init__.py` | Registers the seven tools |
 | `schemas.py` | The tool descriptions the model sees |
 | `store.py` | The two stores: finding the files, locking, reading, writing, and each operation |
+
+## Licence
+
+MIT: see [LICENSE](LICENSE).
