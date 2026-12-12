@@ -9,6 +9,17 @@ import json
 from . import store
 from .schemas import TOOL_SCHEMAS
 
+# Said by Supernova speakers while a tool runs (any plugin may define this; nothing else reads it).
+SPOKEN_CUES = {
+    "lists_list": "Checking the list.",
+    "lists_show": "Checking the list.",
+    "lists_add": "Adding that.",
+    "lists_done": "Ticking that off.",
+    "lists_remove": "Taking that off.",
+    "lists_create": "Starting a list.",
+    "lists_delete": "Deleting that list.",
+}
+
 
 def _ok(payload: dict) -> str:
     return json.dumps({"success": True, **payload}, ensure_ascii=False)
