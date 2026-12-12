@@ -118,7 +118,7 @@ what's been bought. Removing takes it off entirely.
 | A list made in one agent is missing in another | It's personal. Make it shared (create it again with `shared`, or move it between the files by hand) |
 | "List '...' already exists" | Names are unique among the lists an agent can see; add to the existing one or pick another name |
 | "Item '...' not in '...'" | Item text must match exactly apart from case. Ask the agent to show the list and use the item's number |
-| All lists suddenly look empty | The file couldn't be read (for example, a bad hand edit). **Don't add anything yet**: the next change would replace the file. Fix the JSON or restore a backup |
+| "The file ... can't be read" | The file is damaged, for example by a bad hand edit. Nothing is changed until it's fixed, so nothing is lost: fix the JSON in the file the error names, or restore a backup |
 
 Back up by copying `~/.hermes/shared-lists/lists.json` and each agent's `lists/lists.json`.
 
