@@ -21,7 +21,7 @@ machine, like a household shopping list that both the kitchen speaker and your p
 a shared shopping list among its tools. [Hermes Agent](https://github.com/NousResearch/hermes-agent)
 now does the agent part far better than one person's project could, so Supernova's household
 features are being ported to Hermes as plugins, alongside
-[the speakers](https://github.com/JesseCake/Hermes_supernova_speaker_plugin),
+[the speakers](https://github.com/JesseCake/hermes_supernova_speaker_plugin),
 [memory](https://github.com/JesseCake/hermes_supernova_memory),
 [recipes](https://github.com/JesseCake/hermes_recipes) and
 [train times](https://github.com/JesseCake/hermes_ptv_melbourne). This plugin generalises the
