@@ -1,0 +1,20 @@
+name: named-lists
+label: Named Lists
+version: "1.1"
+description: >
+  Create and manage named lists (shopping lists, hunting lists, wishlists,
+  anything flexible) persisted to disk as JSON. Personal lists live per
+  profile; shared=true creates a list every profile on this machine can
+  see. Tools let you create lists, add items, mark them done, remove items,
+  and delete lists.
+author: Jesse
+provides_tools:
+  - lists_list
+  - lists_create
+  - lists_add
+  - lists_show
+  - lists_done
+  - lists_remove
+  - lists_delete
+provides_hooks: []
+requires_env: []
